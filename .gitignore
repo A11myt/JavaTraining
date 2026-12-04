@@ -3,3 +3,13 @@
 
 # Ignore Gradle build output directory
 build
+
+# Eclipse/IntelliJ build output
+bin/
+out/
+*.class
+
+# Dateien, die von den Uebungsprogrammen zur Laufzeit erzeugt werden
+foo1
+foo2
+testout.txt
