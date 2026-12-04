@@ -21,7 +21,9 @@ public enum Planet {
   return numberOfMoons;
   }
   
+  // Die Konstanten sind nach Entfernung aufsteigend sortiert: kleinere
+  // Ordinalzahl = naeher an der Sonne.
   public boolean isCloserToSunThan(Planet other){
-    return this.ordinal() > other.ordinal();
+    return this.ordinal() < other.ordinal();
   }
 }
