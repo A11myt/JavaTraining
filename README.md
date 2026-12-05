@@ -15,6 +15,9 @@ Gradle-Projekt mit Java-21-Toolchain, Tests mit JUnit 5.
 
 Klassen mit Namen `…Test` unter `src/main` sind **Demo-Programme mit `main`** aus den Aufgaben.
 Die automatischen JUnit-Tests liegen unter `app/src/test` und heißen `…Tests`.
+Aufgaben, die ihr Ergebnis nur auf der Konsole ausgeben, werden mit `org.testutil.Konsole`
+geprüft (fängt `System.out` ab), z. B. `ExceptionHandlingTests` oder `AufloesungTests`.
+So sind auch die Antworten zu den Überladungs-Rätseln (`EA3/Test`, `EA4/Aufloesung`) abgesichert.
 
 ## Bauen und testen
 
